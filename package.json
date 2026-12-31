@@ -1,0 +1,13 @@
+{
+  "name": "mochi-music",
+  "version": "1.0.0",
+  "description": "MochiMusic Liquid Glass iOS & Web App",
+  "private": true,
+  "dependencies": {
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/ios": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}
