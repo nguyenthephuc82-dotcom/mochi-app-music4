@@ -3,8 +3,16 @@
   "appName": "MochiMusic",
   "webDir": "www",
   "server": {
+    "url": "https://nguyenthephuc82-dotcom.github.io/mochi-app-music4/www/",
     "iosScheme": "https",
-    "androidScheme": "https"
+    "androidScheme": "https",
+    "allowNavigation": [
+      "*.youtube.com",
+      "*.youtube-nocookie.com",
+      "*.googlevideo.com",
+      "*.googleapis.com",
+      "nguyenthephuc82-dotcom.github.io"
+    ]
   },
   "ios": {
     "contentInset": "automatic",
